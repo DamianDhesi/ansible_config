@@ -5,5 +5,7 @@
   become: true
   roles:
     - update
-    - k8s
+    - role: k8s
+      talos_version: v1.14.7
+      k8s_version: 1.37.3
 # reboot when host reboots
