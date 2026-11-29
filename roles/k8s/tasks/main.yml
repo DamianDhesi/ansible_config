@@ -17,7 +17,7 @@
       --wait-timeout 5m
   become_user: user
 
-- name: upgrade K8s
+- name: Upgrade K8s
   ansible.builtin.command:
     cmd: >-
       talosctl
@@ -26,7 +26,7 @@
       --to {{ k8s_version }}
   become_user: user
 
-- name: upgrade talosctl
+- name: Upgrade talosctl
   ansible.builtin.shell: curl -sL https://talos.dev/install | sh
 
 - name: Update and apply manifests via kustomization yaml
