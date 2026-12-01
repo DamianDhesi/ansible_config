@@ -6,5 +6,5 @@
   roles:
     - update
     - role: uptime-kuma
-      version: 2.5.12
+      version: 2.5.13
 # reboot when host reboots
