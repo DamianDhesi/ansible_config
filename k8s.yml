@@ -6,6 +6,6 @@
   roles:
     - update
     - role: k8s
-      talos_version: v1.14.7
-      k8s_version: 1.37.3
+      talos_version: v1.14.8
+      k8s_version: 1.37.4
 # reboot when host reboots
